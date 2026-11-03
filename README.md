@@ -1,7 +1,7 @@
 # ios-build-scripts
 
 A few small command-line tools for building and shipping iOS apps. Nothing
-fancy and nothing app-specific — just the stuff that wastes an afternoon the
+fancy and nothing app-specific, just the stuff that wastes an afternoon the
 first time you hit it.
 
 Everything here is generic. Set your own scheme, bundle ID, and paths.
@@ -63,7 +63,7 @@ Leave off the color to flatten onto white.
 If your app opens into a small ~320x480 window instead of filling the
 screen, it's missing a proper launch screen, so the system falls back to an
 old screen size. The snippet shows the `project.yml` keys that fix it. Keep
-both the build-setting key and the Info.plist key — together they cover both
+both the build-setting key and the Info.plist key. Together they cover both
 paths and don't conflict.
 
 ---
