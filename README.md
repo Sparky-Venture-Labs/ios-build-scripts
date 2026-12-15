@@ -71,3 +71,9 @@ paths and don't conflict.
 ## License
 
 MIT. Use it however you want.
+
+## Work and docs
+
+- **Open work:** the [issue list](https://github.com/Sparky-Venture-Labs/ios-build-scripts/issues) and the [Dev Tooling board](https://github.com/orgs/Sparky-Venture-Labs/projects/9). Every open issue is on the board.
+- **Docs:** The docs are this README.
+- **Rules for anyone changing this repo:** [ENGINEERING.md](ENGINEERING.md), including how to keep GitHub in sync.
